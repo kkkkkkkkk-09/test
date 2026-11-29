@@ -163,11 +163,30 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 <body class="tp-retro">
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
-    <a class="st-nav-a" href="index.html">홈</a>
-    <a class="st-nav-a is-on" href="list.html">장소등록</a>
+    <a class="st-nav-a" href="index.html">장소등록</a>
+    <a class="st-nav-a is-on" href="list.html">기록목록</a>
     <a class="st-nav-a" href="stat.html">통계화면</a>
   </div>
 </nav>
+
+<section class="st-sec st-dlist" data-st="dlist" data-tab="불편한 장소" data-api="https://script.google.com/macros/s/AKfycbyb-pI4Xwgd8v0R29e4WuMOVGpxWcl9zFv-EIqTpVdxK2Ii2ile6dnc90LpbIRobGM/exec" data-show="장소,불편한 이유" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20">
+  <div class="st-dl-top">
+    <h2 class="st-h">기록 목록</h2>
+    <button class="st-dl-rf" type="button">↻ 새로고침</button>
+  </div>
+  <div class="st-dl-out" aria-live="polite"></div>
+</section>
+<div class="st-dset">
+  
+  
+  
+</div>
+<div class="st-dset">
+  
+  
+  
+</div>
+<a class="st-btn" href="list.html" style="position: relative; left: 35.9%; top: -1px; z-index: 5;">통계보기</a>
 
 
 
@@ -333,27 +352,6 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 .tp-retro .st-btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #1b1b3a}
 .tp-retro .st-sec{margin:30px auto}
 </style>
-
-
-<main>
-  
-  
-  <div class="st-dset">
-    <form class="st-sec st-dform" data-st="dform" data-tab="불편한 장소" data-api="https://script.google.com/macros/s/AKfycbyb-pI4Xwgd8v0R29e4WuMOVGpxWcl9zFv-EIqTpVdxK2Ii2ile6dnc90LpbIRobGM/exec">
-      <h2 class="st-h">불편한 장소</h2>
-      <label class="st-fl"><span>이름</span><input name="이름" required="" type="text" maxlength="100"></label>
-      <label class="st-fl"><span>별점</span><select name="별점" required="" data-kind="rating"><option value="5">★★★★★ (5)</option><option value="4">★★★★☆ (4)</option><option value="3">★★★☆☆ (3)</option><option value="2">★★☆☆☆ (2)</option><option value="1">★☆☆☆☆ (1)</option></select></label>
-      <label class="st-fl"><span>장소</span><input name="장소" type="text" maxlength="100"></label>
-      
-      <label class="st-fl"><span>불편한 이유</span><input name="불편한 이유" type="text" maxlength="100"></label><button class="st-btn st-sub" type="submit">저장하기</button>
-      <p class="st-fmsg" aria-live="polite"></p>
-    </form>
-    
-    
-    
-  </div>
-  <a class="st-btn" href="stat.html" style="position: relative; left: 14.1%; top: -23px; z-index: 5; background-color: rgb(240, 220, 92);">통계 보러가기</a>
-</main>
 
 
 <script data-studio="js">
